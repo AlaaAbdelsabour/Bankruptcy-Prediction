@@ -130,34 +130,6 @@ The preprocessing stage includes:
 
 ---
 
-## How to Run
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/AlaaAbdelsabour/Bankruptcy-Prediction.git
-```
-
-2. Install the required packages
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-4. Run the notebooks in order:
-
-* `01_eda.ipynb`
-* `02_data_cleaning.ipynb`
-* `03_model_building.ipynb`
-
----
-
 ## Future Improvements
 
 * Apply SMOTE or other resampling techniques.
